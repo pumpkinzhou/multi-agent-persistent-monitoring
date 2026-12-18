@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persistent_monitoring"
+version = "0.1.0"
+license = {text = "MIT"}
+description = "Event-driven IPA for multi-agent persistent monitoring in 1-D"
+requires-python = ">=3.13"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+plot = ["matplotlib"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["persistent_monitoring"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

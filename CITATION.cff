@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the relevant paper listed below."
+type: software
+title: "Persistent monitoring in 1-D — event-driven IPA"
+authors:
+  - family-names: Zhou
+    given-names: Nan
+version: "0.1.0"
+license: MIT
+abstract: >-
+  MATLAB and Python implementations of event-driven infinitesimal
+  perturbation analysis (IPA) for multi-agent persistent monitoring
+  in one dimension. The software optimizes agent switching points and
+  dwell times to minimize average target uncertainty.
+references:
+  - type: article
+    title: "Optimal Event-Driven Multiagent Persistent Monitoring of a Finite Set of Data Sources"
+    authors:
+      - family-names: Zhou
+        given-names: Nan
+      - family-names: Yu
+        given-names: Xi
+      - family-names: Andersson
+        given-names: Sean B.
+      - family-names: Cassandras
+        given-names: Christos G.
+    journal: IEEE Transactions on Automatic Control
+    year: 2018
+    volume: 63
+    issue: 12
+    start: 4204
+    end: 4217
+    doi: 10.1109/TAC.2018.2829469
+  - type: article
+    title: "The Price of Decentralization: Event-Driven Optimization for Multiagent Persistent Monitoring Tasks"
+    authors:
+      - family-names: Zhou
+        given-names: Nan
+      - family-names: Cassandras
+        given-names: Christos G.
+      - family-names: Yu
+        given-names: Xi
+      - family-names: Andersson
+        given-names: Sean B.
+    journal: IEEE Transactions on Control of Network Systems
+    year: 2021
+    volume: 8
+    issue: 2
+    start: 976
+    end: 986
+    doi: 10.1109/TCNS.2020.3047314

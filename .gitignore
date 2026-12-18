@@ -1,0 +1,46 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# MATLAB autosave / backup
+*.asv
+*.m~
+*.autosave
+
+# MATLAB / Simulink generated build output
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+*.slxc
+*.mex*
+codegen/
+
+# MATLAB Compiler (deployed apps / installers)
+for_redistribution/
+for_redistribution_files_only/
+for_testing/
+*.exe
+*.mlappinstall
+*.prj.bak
+readme.txt.bak
+mccExcludedFiles.log
+requiredMCRProducts.txt
+splash.png
+unresolvedSymbols.txt
+
+# Generated media / output
+*.avi
+*.wav
+*.zip
+*.rar
+legacy/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
