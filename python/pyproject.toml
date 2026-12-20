@@ -4,18 +4,19 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "persistent_monitoring"
-version = "0.1.0"
-license = {text = "MIT"}
-description = "Event-driven IPA for multi-agent persistent monitoring in 1-D"
+version = "0.2.0"
+description = "IPA-based optimization for multi-agent persistent monitoring"
 requires-python = ">=3.13"
+license = {text = "MIT"}
 dependencies = ["numpy"]
 
 [project.optional-dependencies]
 plot = ["matplotlib"]
+video = ["matplotlib", "imageio-ffmpeg"]      # saving animations as .mp4
 test = ["pytest"]
 
 [tool.setuptools]
-packages = ["persistent_monitoring"]
+packages = ["persistent_monitoring", "persistent_monitoring.core", "persistent_monitoring.line1d", "persistent_monitoring.graph", "persistent_monitoring.graph_threshold_policy", "persistent_monitoring.plane2d"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

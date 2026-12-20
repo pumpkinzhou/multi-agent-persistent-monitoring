@@ -1,51 +1,68 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the relevant paper listed below."
 type: software
-title: "Persistent monitoring in 1-D — event-driven IPA"
+title: "IPA-based optimization for multi-agent persistent monitoring"
+abstract: >-
+  MATLAB and Python implementations of infinitesimal perturbation analysis
+  for 1D trajectories, graph-limited mobility, threshold policies on graphs,
+  and 2D elliptical trajectories.
+repository-code: "https://github.com/pumpkinzhou/multi-agent-persistent-monitoring"
+version: "0.2.0"
+license: MIT
 authors:
   - family-names: Zhou
     given-names: Nan
-version: "0.1.0"
-license: MIT
-abstract: >-
-  MATLAB and Python implementations of event-driven infinitesimal
-  perturbation analysis (IPA) for multi-agent persistent monitoring
-  in one dimension. The software optimizes agent switching points and
-  dwell times to minimize average target uncertainty.
 references:
   - type: article
     title: "Optimal Event-Driven Multiagent Persistent Monitoring of a Finite Set of Data Sources"
     authors:
-      - family-names: Zhou
-        given-names: Nan
-      - family-names: Yu
-        given-names: Xi
-      - family-names: Andersson
-        given-names: Sean B.
-      - family-names: Cassandras
-        given-names: Christos G.
-    journal: IEEE Transactions on Automatic Control
+      - {family-names: Zhou, given-names: N.}
+      - {family-names: Yu, given-names: X.}
+      - {family-names: Andersson, given-names: S. B.}
+      - {family-names: Cassandras, given-names: C. G.}
+    journal: "IEEE Transactions on Automatic Control"
     year: 2018
     volume: 63
     issue: 12
     start: 4204
     end: 4217
-    doi: 10.1109/TAC.2018.2829469
+    doi: "10.1109/TAC.2018.2829469"
+    url: "https://par.nsf.gov/servlets/purl/10089830"
   - type: article
     title: "The Price of Decentralization: Event-Driven Optimization for Multiagent Persistent Monitoring Tasks"
     authors:
-      - family-names: Zhou
-        given-names: Nan
-      - family-names: Cassandras
-        given-names: Christos G.
-      - family-names: Yu
-        given-names: Xi
-      - family-names: Andersson
-        given-names: Sean B.
-    journal: IEEE Transactions on Control of Network Systems
-    year: 2021
+      - {family-names: Zhou, given-names: N.}
+      - {family-names: Cassandras, given-names: C. G.}
+      - {family-names: Yu, given-names: X.}
+      - {family-names: Andersson, given-names: S. B.}
+    journal: "IEEE Transactions on Control of Network Systems"
     volume: 8
     issue: 2
     start: 976
     end: 986
-    doi: 10.1109/TCNS.2020.3047314
+    year: 2021
+    doi: "10.1109/TCNS.2020.3047314"
+  - type: article
+    title: "Optimal event-driven multi-agent persistent monitoring with graph-limited mobility"
+    authors:
+      - {family-names: Zhou, given-names: N.}
+      - {family-names: Cassandras, given-names: C. G.}
+      - {family-names: Yu, given-names: X.}
+      - {family-names: Andersson, given-names: S. B.}
+    journal: "IFAC PapersOnLine"
+    volume: 50
+    issue: 1
+    start: 2181
+    end: 2186
+    year: 2017
+    doi: "10.1016/j.ifacol.2017.08.278"
+  - type: conference-paper
+    title: "Optimal threshold-based control policies for persistent monitoring on graphs"
+    authors:
+      - {family-names: Zhou, given-names: N.}
+      - {family-names: Cassandras, given-names: C. G.}
+      - {family-names: Yu, given-names: X.}
+      - {family-names: Andersson, given-names: S. B.}
+    collection-title: "American Control Conference"
+    year: 2019
+    url: "https://par.nsf.gov/servlets/purl/10122831"

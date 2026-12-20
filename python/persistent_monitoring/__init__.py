@@ -1,12 +1,12 @@
-"""Event-driven IPA for multi-agent persistent monitoring in 1-D.
+"""IPA-based optimization for multi-agent persistent monitoring.
 
-Zhou, Yu, Andersson, Cassandras, IEEE TAC 2018 ("Optimal event-driven
-multi-agent persistent monitoring of a finite set of data sources") and
-"The price of decentralization".
+The line1d, graph, graph_threshold_policy and plane2d packages cover 1D
+trajectories, graph-limited mobility, threshold policies on graphs and
+2D elliptical trajectories. The top-level API retains the 1D functions.
 """
-from .params import Problem, example_params, make_problem
-from .trajectory import init_trajectory, switch_times
-from .ipa import ipa_gradient, optimize_trajectories, coverage_gain
+from .line1d import (Problem, example_params, make_problem, init_trajectory,
+                     switch_times, ipa_gradient, optimize_trajectories,
+                     coverage_gain)
 
 __all__ = [
     "Problem", "example_params", "make_problem",

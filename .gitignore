@@ -31,6 +31,8 @@ unresolvedSymbols.txt
 
 # Generated media / output
 *.avi
+*.mp4
+*.gif
 *.wav
 *.zip
 *.rar

@@ -4,7 +4,7 @@ function unitTests()
 %   Run from the repository root after setup:
 %       setup; unitTests
 %
-%   No legacy code is needed.  Three kinds of checks:
+%   Three kinds of checks:
 %     * analytic  - closed-form answers (hand-derived),
 %     * golden    - values recorded from the current implementation
 %                   (change them only on purpose, after verifying the change),
@@ -139,6 +139,14 @@ chk(sprintf('IPA vs finite differences (2 agents), err theta=%.1e W=%.1e', errT,
 % gradient is zero beyond the switching points the agents actually reach
 chk('gradient zero for unreached switching points', all(all(cT(:, end-3:end) == 0)) && all(all(cW(:, end-3:end) == 0)));
 
+%% ---- time-stepped simulation used by the animation ----------------------
+Ps = exampleParams();  Ps.T = 60;
+[thS, WS] = initTrajectory(5, 40, 0.5, 60, 'sweep', Ps.tar);
+[~, ~, ~, Jsim] = simulateLine(Ps, thS, WS, 0, 0.01);
+[~, ~, Jex] = ipaGradient(thS, WS, Ps, 0, 1);
+chk(sprintf('simulateLine J %.4f vs exact %.4f', Jsim(end), Jex), abs(Jsim(end) - Jex) < 2e-3 * Jex);
+
+chk('decentralized demo reports post-update costs', checkDemoCosts());
 fprintf('\n%d / %d unit tests passed\n', nTot - nFail, nTot);
 if nFail > 0, error('unitTests:failed', '%d unit test(s) failed', nFail); end
 fprintf('ALL UNIT TESTS PASSED\n');
@@ -168,4 +176,10 @@ try
 catch e
     ok = strcmp(e.identifier, id);
 end
+end
+
+function ok = checkDemoCosts()
+numIter = 1; animate = false;
+runDecentralizedDemo;
+ok = max(abs(costHistory(:, end) - [33.4617; 33.4617; 33.2269])) < 5e-5;
 end
